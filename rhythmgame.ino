@@ -17,7 +17,7 @@ byte smiley[8] = {
   0b00000, 0b10001, 0b01110, 0b00000
 };
 
-// Carattere custom 2: nota musicale
+// Carattere: nota musicale
 byte noteChar[8] = {
   0b00100, 0b00110, 0b00101, 0b00100,
   0b01100, 0b11100, 0b01000, 0b00000
